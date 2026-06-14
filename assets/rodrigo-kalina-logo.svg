@@ -1,0 +1,12 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Rodrigo Kalina Gym & Fitness</title>
+  <desc id="desc">Marca temporal con cabeza de lobo geométrica y monograma RK en tonos negro, rojo, gris y blanco.</desc>
+  <rect width="512" height="512" rx="72" fill="#080808"/>
+  <path d="M104 136L164 78L218 122L256 78L294 122L348 78L408 136L382 270L256 424L130 270L104 136Z" fill="#151515" stroke="#D9232E" stroke-width="18" stroke-linejoin="round"/>
+  <path d="M165 172L222 196L256 168L290 196L347 172L326 256L256 344L186 256L165 172Z" fill="#F5F5F2"/>
+  <path d="M203 220L238 238L214 253L184 240L203 220Z" fill="#080808"/>
+  <path d="M309 220L274 238L298 253L328 240L309 220Z" fill="#080808"/>
+  <path d="M238 282H274L256 315L238 282Z" fill="#D9232E"/>
+  <path d="M128 390H384" stroke="#D9232E" stroke-width="18" stroke-linecap="round"/>
+  <text x="256" y="464" fill="#F5F5F2" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="900" text-anchor="middle" letter-spacing="8">RK</text>
+</svg>
